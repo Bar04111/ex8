@@ -3,7 +3,7 @@
 ## Team Details
 * **Student 1:** Bar Nahman | 207851213
 * **Student 2:** [Full Name] | [ID]
-* **GitHub Repository:** [https://github.com/your-username/smart-campus-parking-ex8]
+* **GitHub Repository:** https://github.com/Bar04111/ex8.git
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
 ## Build & Verify (No MySQL Needed for Domain Tests)
